@@ -21,4 +21,4 @@
 </details>
 
 ### [Covention](https://github.com/dev-trailblazers/studyroom-frontend/wiki/Convention)
-### [Notification]()
+### [Notification](https://github.com/orgs/dev-trailblazers/discussions/9)
