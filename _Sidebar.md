@@ -1,4 +1,4 @@
-## [Home](https://github.com/Code-Review-Community/code-review-backend/wiki)
+## [Home](https://github.com/dev-trailblazers/studyroom-frontend/wiki)
 
 ## Progress
 
