@@ -23,7 +23,7 @@
 
 <br>
 
-## [Convention](https://github.com/Code-Review-Community/code-review-backend/wiki/Convention)
+## [Convention](https://github.com/dev-trailblazers/studyroom-frontend/wiki/Convention)
 <br>
 
 ## [Notification](https://github.com/orgs/Code-Review-Community/discussions/9)
