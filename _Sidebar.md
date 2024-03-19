@@ -20,5 +20,5 @@
 </div>
 </details>
 
-### [Covention](https://github.com/Code-Review-Community/code-review-backend/wiki/Convention)
-### [Notification](https://github.com/orgs/Code-Review-Community/discussions/9)
+### [Covention](https://github.com/dev-trailblazers/studyroom-frontend/wiki/Convention)
+### [Notification]()
